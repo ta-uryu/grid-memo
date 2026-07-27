@@ -1,18 +1,22 @@
-# GridMemo
+# TileJot
 
 **1枚のボードで、考えを見渡す。役目が終わったメモは、自然に消える。**
 
-GridMemoは、タスク、アイデア、予定などを自由なグリッドへ並べて、全体をひと目で見渡せるMac用メモアプリです。分類や整理に時間をかけず、必要な場所をクリックしてすぐに書き始められます。
+TileJotは、タスク、アイデア、予定などを自由なグリッドへ並べて、全体をひと目で見渡せるMac用メモアプリです。分類や整理に時間をかけず、必要な場所をクリックしてすぐに書き始められます。
 
-このリポジトリでは無料お試し版を配布しています。新機能の追加は予定しておらず、必要に応じてバグ修正のみを行います。
-
-![GridMemoのスクリーンショット](docs/images/grid-memo.png)
+![TileJotのスクリーンショット](docs/images/grid-memo.png)
 
 ## ダウンロード
 
-[最新のGridMemoをダウンロード](https://github.com/ta-uryu/grid-memo/releases/latest)
+複数ボードや表示の細かな調整に対応したTileJot Proは、Mac App Storeで買い切り¥800で販売しています。
 
-DMGを開き、GridMemoを「アプリケーション」フォルダへ移動してください。macOS 12以降に対応しています。
+[Mac App StoreでTileJot Proを購入](https://apps.apple.com/jp/app/gridmemo/id6790438170)
+
+利用期限のない無料版も引き続き配布しています。
+
+[最新のTileJot 無料版をダウンロード](https://github.com/ta-uryu/grid-memo/releases/latest)
+
+DMGを開き、TileJotを「アプリケーション」フォルダへ移動してください。macOS 12以降に対応しています。
 
 ## できること
 
@@ -32,13 +36,13 @@ DMGを開き、GridMemoを「アプリケーション」フォルダへ移動し
 
 重要さや緊急度でセルを結合し、いまやることを一枚に並べます。
 
-![優先度で整理したGridMemoのボード](docs/images/priority-board.png)
+![優先度で整理したTileJotのボード](docs/images/priority-board.png)
 
 ### 週間スケジュールにする
 
 上段を曜日の見出しにして、その日のタスクや予定を下へ積み上げます。
 
-![週間スケジュールとして使うGridMemoのボード](docs/images/weekly-schedule.png)
+![週間スケジュールとして使うTileJotのボード](docs/images/weekly-schedule.png)
 
 ## サポート
 
@@ -49,4 +53,4 @@ DMGを開き、GridMemoを「アプリケーション」フォルダへ移動し
 
 Copyright (c) 2026 ta-uryu. All rights reserved.
 
-本リポジトリの内容および配布物は独占的（proprietary）です。利用・複製・改変・再配布は許可していません。詳細は [LICENSE](LICENSE) を参照してください。
+本リポジトリは独占的（proprietary）です。ソースコードの利用・複製・改変・再配布は許可していません。詳細は [LICENSE](LICENSE) を参照してください。
