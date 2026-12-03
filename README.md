@@ -10,7 +10,7 @@ TileJotは、タスク、アイデア、予定などを自由なグリッドへ�
 
 複数ボードや表示の細かな調整に対応したTileJot Proは、Mac App Storeで買い切り¥800で販売しています。
 
-[Mac App StoreでTileJot Proを購入](https://apps.apple.com/jp/app/gridmemo/id6790438170)
+[Mac App StoreでTileJot Proを購入](https://apps.apple.com/jp/app/tilejot-pro/id6790438170)
 
 利用期限のない無料版も引き続き配布しています。
 
